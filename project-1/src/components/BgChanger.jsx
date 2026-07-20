@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 
-function Project1() {
+function BgChanger() {
   const [color, setColor] = useState('black');
 
   return (
@@ -91,4 +91,4 @@ function Project1() {
   );
 }
 
-export default Project1;
+export default BgChanger;

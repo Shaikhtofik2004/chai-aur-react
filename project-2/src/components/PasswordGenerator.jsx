@@ -1,6 +1,6 @@
 import React, { useState, useCallback, useEffect, useRef } from 'react';
 
-function Project2() {
+function PasswordGenerator() {
   const [length, setLength] = useState(8);
   const [numberAllowed, setNumberAllowed] = useState(false);
   const [charAllowed, setCharAllowed] = useState(false);
@@ -102,4 +102,4 @@ function Project2() {
   );
 }
 
-export default Project2;
+export default PasswordGenerator;
